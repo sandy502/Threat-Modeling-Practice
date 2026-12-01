@@ -3,7 +3,7 @@
   "summary": {
     "title": "Online Payments Processing Platform",
     "owner": "A development team",
-    "description": "This threat model has been provided by the OWASP Threat Model Cookbook:\nthreat-model-cookbook/Flow Diagram/payment",
+    "description": "This threat model has been provided by the OWASP Threat Model Cookbook:\nthreat-model-cookbook/Flow Diagram/Onboarding",
     "id": 0
   },
   "detail": {
