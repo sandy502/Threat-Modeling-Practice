@@ -1,0 +1,13 @@
+THREAT MODELING FOR CUSTOMER ONBOARDING
+
+Step 1: Onboarding Scope & Assumptions
+In scope:
+Regular New user Signup
+Creation of UPI ID
+Checking of email, phone number, OTP Checks
+Initial UPI ID / QR Creation
+
+Step 2: Build Your Onboarding Data Flow Diagram (DFD)
+Step 3: Apply STRIDE Across Every Boundary & Element
+Step 4: Define Security Requirements for User Onboarding
+Step 5: Rate Risk & Plan Verification
